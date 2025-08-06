@@ -1,0 +1,35 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs and runtime
+logs/
+*.log
+*.sqlite3
+
+# Local environment
+.env
+.env.*
+*.env
+
+# Activity logs
+activity.log
+logs/activity/*.log
+
+# IDE/Editor
+.vscode/
+.idea/
+
+# Docker
+*.tar
+*.img
+*.pid
+.dockerignore
+Dockerfile
+
+# System
+.DS_Store
+Thumbs.db
+
+venv

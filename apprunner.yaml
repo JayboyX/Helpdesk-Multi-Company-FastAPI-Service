@@ -1,0 +1,20 @@
+version: 1.0
+runtime: python3
+
+build:
+  commands:
+    pre-build:
+      - python -m pip install --upgrade pip
+    build:
+      - pip install -r requirements.txt
+
+run:
+  # Launch FastAPI via Gunicorn + UvicornWorker on port 8080
+  command: >
+    gunicorn app.main:app
+      -w 4
+      -k uvicorn.workers.UvicornWorker
+      --bind 0.0.0.0:8080
+
+  network:
+    port: 8080
